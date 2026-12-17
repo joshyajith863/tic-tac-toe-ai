@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tic-Tac-Toe vs AI</title>
+  <meta name="description" content="Classic tic-tac-toe against a computer opponent, from a casual Easy mode to an unbeatable Hard mode that uses minimax.">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    #board { display: grid; grid-template-columns: repeat(3, 96px); gap: 8px; }
+    .cell { width: 96px; height: 96px; padding: 0; font-size: 52px; font-weight: 700; border-radius: 12px; }
+    .cell.x { color: var(--blue); } .cell.o { color: var(--accent); }
+    .cell.win { background: #2f4a3f; border-color: var(--good); }
+  </style>
+</head>
+<body>
+  <h1>Tic-Tac-Toe vs AI</h1>
+  <p class="how">You are X. Get three in a row before the computer does. On Hard, the best you can do is a draw.</p>
+  <div class="row">
+    <select id="level" aria-label="Difficulty"><option value="easy">Easy</option><option value="medium" selected>Medium</option><option value="hard">Hard</option></select>
+    <button class="primary" id="restart">New game</button>
+  </div>
+  <div class="hud">You <b id="sx">0</b> Draws <b id="sd">0</b> Computer <b id="so">0</b></div>
+  <div id="board"></div>
+  <p class="msg" id="msg">Your move.</p>
+  <script src="game.js"></script>
+</body>
+</html>
